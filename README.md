@@ -1,6 +1,23 @@
 # 🚀 RKBlog – Modern Social Blogging Platform
 
-![RKBlog Banner](https://via.placeholder.com/1200x400.png?text=RKBlog+-+Share+Your+Unique+Voice)
+<p align="center">
+  <img src="./assets/banner.png" alt="RKBlog Banner" width="100%" />
+</p>
+
+<p align="center">
+  <strong>Share your unique voice with the world.</strong><br/>
+  A production-ready full-stack social blogging platform built using the MERN stack with secure authentication, real-time notifications, and a modern UI/UX system.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-React-blue?style=for-the-badge&logo=react" />
+  <img src="https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge&logo=node.js" />
+  <img src="https://img.shields.io/badge/Database-MongoDB-brightgreen?style=for-the-badge&logo=mongodb" />
+  <img src="https://img.shields.io/badge/Auth-JWT-orange?style=for-the-badge&logo=jsonwebtokens" />
+  <img src="https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel" />
+</p>
+
+---
 
 > A production-ready full-stack social blogging platform built using the MERN stack with real-time notifications, secure authentication, and a modern UI/UX system.
 
@@ -8,7 +25,7 @@
 
 ## 🌍 Live Application
 
-🔗 **Frontend (Vercel):** https://rkblog-frontend.vercel.app  
+🔗 **Frontend (Vercel):** [https://rkblog-frontend.vercel.app](https://rk-blog-frontend.vercel.app/)  
 🔌 **Backend (Render API):** https://rkblog-backend.onrender.com  
 
 ---
@@ -248,8 +265,8 @@ http://localhost:5173
 **Raja Kumar**  
 Final-Year B.Tech Computer Science Engineer  
 
-GitHub: https://github.com/your-username  
-LinkedIn: https://linkedin.com/in/your-profile  
+GitHub: https://github.com/sahni-raja  
+LinkedIn: https://linkedin.com/in/raja-sahani 
 
 ---
 
