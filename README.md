@@ -1,7 +1,7 @@
 # 🚀 RKBlog – Modern Social Blogging Platform
 
 <p align="center">
-  <img src="./assets/banner.png" alt="RKBlog Banner" width="100%" />
+  <img src="./src/assets/banner.png" alt="RKBlog Banner" width="100%" />
 </p>
 
 <p align="center">
